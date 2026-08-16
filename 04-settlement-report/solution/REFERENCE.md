@@ -119,5 +119,5 @@ the status as returned by our financial partners". 로컬 상태는 파트너 �
 
 ## 연결된 디버깅 박스
 
-- A, B, C -> [`debugging/05-read-consistency`](../../../debugging/05-read-consistency)
-- D -> [`debugging/03-partial-failure`](../../../debugging/03-partial-failure)
+- A, B, C -> [`debugging/05-read-consistency`](https://github.com/junhyeong9812/debugging/tree/main/05-read-consistency)
+- D -> [`debugging/03-partial-failure`](https://github.com/junhyeong9812/debugging/tree/main/03-partial-failure)

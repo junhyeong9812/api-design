@@ -88,6 +88,6 @@ Best-Effort / Eventually Consistent / Accurate **3가지 모드로 정확도와 
 
 ## 연결된 디버깅 박스
 
-- A 수량 관리 -> [`debugging/01-lost-update`](../../../debugging/01-lost-update)
-- B 인당 제한 -> [`debugging/02-toctou-idempotency`](../../../debugging/02-toctou-idempotency)
-- C 응답 시점 -> [`debugging/03-partial-failure`](../../../debugging/03-partial-failure)
+- A 수량 관리 -> [`debugging/01-lost-update`](https://github.com/junhyeong9812/debugging/tree/main/01-lost-update)
+- B 인당 제한 -> [`debugging/02-toctou-idempotency`](https://github.com/junhyeong9812/debugging/tree/main/02-toctou-idempotency)
+- C 응답 시점 -> [`debugging/03-partial-failure`](https://github.com/junhyeong9812/debugging/tree/main/03-partial-failure)

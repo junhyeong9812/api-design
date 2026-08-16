@@ -110,7 +110,7 @@
 
 | 못 짚은 항목 | 박스 |
 |---|---|
-| A 멱등성 | [`debugging/02-toctou-idempotency`](../../../debugging/02-toctou-idempotency), [`debugging/06-retry-duplication`](../../../debugging/06-retry-duplication) |
-| B 누적 상한 | [`debugging/01-lost-update`](../../../debugging/01-lost-update) |
-| C 부분 실패 | [`debugging/03-partial-failure`](../../../debugging/03-partial-failure) |
-| C 잠금 순서 | [`debugging/04-lock-ordering`](../../../debugging/04-lock-ordering) |
+| A 멱등성 | [`debugging/02-toctou-idempotency`](https://github.com/junhyeong9812/debugging/tree/main/02-toctou-idempotency), [`debugging/06-retry-duplication`](https://github.com/junhyeong9812/debugging/tree/main/06-retry-duplication) |
+| B 누적 상한 | [`debugging/01-lost-update`](https://github.com/junhyeong9812/debugging/tree/main/01-lost-update) |
+| C 부분 실패 | [`debugging/03-partial-failure`](https://github.com/junhyeong9812/debugging/tree/main/03-partial-failure) |
+| C 잠금 순서 | [`debugging/04-lock-ordering`](https://github.com/junhyeong9812/debugging/tree/main/04-lock-ordering) |

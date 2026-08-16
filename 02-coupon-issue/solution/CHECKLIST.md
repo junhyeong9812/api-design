@@ -91,7 +91,7 @@
 
 | 못 짚은 항목 | 박스 |
 |---|---|
-| A 수량 관리 | [`debugging/01-lost-update`](../../../debugging/01-lost-update) |
-| B 인당 제한 | [`debugging/02-toctou-idempotency`](../../../debugging/02-toctou-idempotency) |
-| C 응답 시점 | [`debugging/03-partial-failure`](../../../debugging/03-partial-failure) |
-| F 조회 | [`debugging/05-read-consistency`](../../../debugging/05-read-consistency) |
+| A 수량 관리 | [`debugging/01-lost-update`](https://github.com/junhyeong9812/debugging/tree/main/01-lost-update) |
+| B 인당 제한 | [`debugging/02-toctou-idempotency`](https://github.com/junhyeong9812/debugging/tree/main/02-toctou-idempotency) |
+| C 응답 시점 | [`debugging/03-partial-failure`](https://github.com/junhyeong9812/debugging/tree/main/03-partial-failure) |
+| F 조회 | [`debugging/05-read-consistency`](https://github.com/junhyeong9812/debugging/tree/main/05-read-consistency) |

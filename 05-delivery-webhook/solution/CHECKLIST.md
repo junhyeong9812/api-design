@@ -97,6 +97,6 @@
 
 | 못 짚은 항목 | 박스 |
 |---|---|
-| A 중복 수신 | [`debugging/06-retry-duplication`](../../../debugging/06-retry-duplication) |
-| A 의 check-then-act | [`debugging/02-toctou-idempotency`](../../../debugging/02-toctou-idempotency) |
-| C, D 유실 | [`debugging/03-partial-failure`](../../../debugging/03-partial-failure) |
+| A 중복 수신 | [`debugging/06-retry-duplication`](https://github.com/junhyeong9812/debugging/tree/main/06-retry-duplication) |
+| A 의 check-then-act | [`debugging/02-toctou-idempotency`](https://github.com/junhyeong9812/debugging/tree/main/02-toctou-idempotency) |
+| C, D 유실 | [`debugging/03-partial-failure`](https://github.com/junhyeong9812/debugging/tree/main/03-partial-failure) |

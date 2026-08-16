@@ -147,6 +147,6 @@ immutable Money Order, 모든 엔트리 합이 0인 복식부기.
 
 ## 연결된 디버깅 박스
 
-- A -> [`debugging/02-toctou-idempotency`](../../../debugging/02-toctou-idempotency), [`debugging/06-retry-duplication`](../../../debugging/06-retry-duplication)
-- B -> [`debugging/01-lost-update`](../../../debugging/01-lost-update)
-- C -> [`debugging/03-partial-failure`](../../../debugging/03-partial-failure), [`debugging/04-lock-ordering`](../../../debugging/04-lock-ordering)
+- A -> [`debugging/02-toctou-idempotency`](https://github.com/junhyeong9812/debugging/tree/main/02-toctou-idempotency), [`debugging/06-retry-duplication`](https://github.com/junhyeong9812/debugging/tree/main/06-retry-duplication)
+- B -> [`debugging/01-lost-update`](https://github.com/junhyeong9812/debugging/tree/main/01-lost-update)
+- C -> [`debugging/03-partial-failure`](https://github.com/junhyeong9812/debugging/tree/main/03-partial-failure), [`debugging/04-lock-ordering`](https://github.com/junhyeong9812/debugging/tree/main/04-lock-ordering)

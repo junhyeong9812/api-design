@@ -90,6 +90,6 @@
 
 | 못 짚은 항목 | 박스 |
 |---|---|
-| A 합계 일치, B 페이지네이션 | [`debugging/05-read-consistency`](../../../debugging/05-read-consistency) |
-| C read replica | [`debugging/05-read-consistency`](../../../debugging/05-read-consistency) |
-| D 추적 가능성 | [`debugging/03-partial-failure`](../../../debugging/03-partial-failure) (흔적을 남기는 것의 가치) |
+| A 합계 일치, B 페이지네이션 | [`debugging/05-read-consistency`](https://github.com/junhyeong9812/debugging/tree/main/05-read-consistency) |
+| C read replica | [`debugging/05-read-consistency`](https://github.com/junhyeong9812/debugging/tree/main/05-read-consistency) |
+| D 추적 가능성 | [`debugging/03-partial-failure`](https://github.com/junhyeong9812/debugging/tree/main/03-partial-failure) (흔적을 남기는 것의 가치) |

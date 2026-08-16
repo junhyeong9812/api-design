@@ -129,6 +129,6 @@
 
 | 못 짚은 항목 | 가서 풀 박스 |
 |---|---|
-| D 잔액 차감 | [`debugging/01-lost-update`](../../../debugging/01-lost-update) |
+| D 잔액 차감 | [`debugging/01-lost-update`](https://github.com/junhyeong9812/debugging/tree/main/01-lost-update) |
 | E 멱등성 | `debugging/02-toctou-idempotency` |
 | G 부분 실패 | `debugging/03-partial-failure` |

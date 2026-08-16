@@ -96,7 +96,7 @@ increment/decrement 는 본질적으로 멱등하지 않아 모든 재시도가 
 
 ## 연결된 디버깅 박스
 
-- A -> [`debugging/01-lost-update`](../../../debugging/01-lost-update)
-- B -> [`debugging/04-lock-ordering`](../../../debugging/04-lock-ordering)
-- C -> [`debugging/06-retry-duplication`](../../../debugging/06-retry-duplication)
-- F -> [`debugging/03-partial-failure`](../../../debugging/03-partial-failure)
+- A -> [`debugging/01-lost-update`](https://github.com/junhyeong9812/debugging/tree/main/01-lost-update)
+- B -> [`debugging/04-lock-ordering`](https://github.com/junhyeong9812/debugging/tree/main/04-lock-ordering)
+- C -> [`debugging/06-retry-duplication`](https://github.com/junhyeong9812/debugging/tree/main/06-retry-duplication)
+- F -> [`debugging/03-partial-failure`](https://github.com/junhyeong9812/debugging/tree/main/03-partial-failure)

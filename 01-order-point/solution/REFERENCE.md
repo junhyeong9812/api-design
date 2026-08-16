@@ -110,6 +110,6 @@ A 가 B 에게서 사는 동시에 B 가 A 에게서 사면 데드락. 해법은
 
 | 체크리스트 구획 | 박스 |
 |---|---|
-| D 잔액 차감 | [`debugging/01-lost-update`](../../../debugging/01-lost-update) |
-| E 멱등성, F 동시 요청 | [`debugging/02-toctou-idempotency`](../../../debugging/02-toctou-idempotency) |
-| G 부분 실패 | [`debugging/03-partial-failure`](../../../debugging/03-partial-failure) |
+| D 잔액 차감 | [`debugging/01-lost-update`](https://github.com/junhyeong9812/debugging/tree/main/01-lost-update) |
+| E 멱등성, F 동시 요청 | [`debugging/02-toctou-idempotency`](https://github.com/junhyeong9812/debugging/tree/main/02-toctou-idempotency) |
+| G 부분 실패 | [`debugging/03-partial-failure`](https://github.com/junhyeong9812/debugging/tree/main/03-partial-failure) |

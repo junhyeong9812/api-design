@@ -110,5 +110,5 @@ DNS Enactor 하나가 비정상적으로 지연되는 동안 다른 Enactor 가 
 
 ## 연결된 디버깅 박스
 
-- A -> [`debugging/06-retry-duplication`](../../../debugging/06-retry-duplication), [`debugging/02-toctou-idempotency`](../../../debugging/02-toctou-idempotency)
-- C, D -> [`debugging/03-partial-failure`](../../../debugging/03-partial-failure)
+- A -> [`debugging/06-retry-duplication`](https://github.com/junhyeong9812/debugging/tree/main/06-retry-duplication), [`debugging/02-toctou-idempotency`](https://github.com/junhyeong9812/debugging/tree/main/02-toctou-idempotency)
+- C, D -> [`debugging/03-partial-failure`](https://github.com/junhyeong9812/debugging/tree/main/03-partial-failure)
